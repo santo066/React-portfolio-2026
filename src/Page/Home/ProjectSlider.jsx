@@ -8,6 +8,7 @@ import 'swiper/css/effect-coverflow';
 import 'swiper/css/effect-cards';
 import 'swiper/css/pagination';
 import 'swiper/css/navigation';
+import project1 from '../../assets/project_image.png';
 
 const PROJECTS_DATA = [
   {
@@ -16,8 +17,7 @@ const PROJECTS_DATA = [
     category: 'Frontend Projects',
     description:
       'This project is a responsive and visually clean frontend application developed with React.js and Tailwind CSS. It features modular components, smooth navigation, and consistent design patterns. The UI is optimized for mobile, tablet, and desktop devices, ensuring accessibility and performance while maintaining a modern look and feel.',
-    image:
-      'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80',
+    image: project1,
     liveUrl: '#',
   },
   {
@@ -26,8 +26,7 @@ const PROJECTS_DATA = [
     category: 'React Projects',
     description:
       'A full-featured modern online store built using React.js, React Router, and Tailwind CSS. Includes dynamic product filtering, interactive cart drawer, smooth page transitions, and a mobile-first checkout flow designed for fast load times and high conversion.',
-    image:
-      'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80',
+    image: project1,
     liveUrl: '#',
   },
   {
@@ -36,8 +35,7 @@ const PROJECTS_DATA = [
     category: 'Webflow Projects',
     description:
       'Custom high-converting digital marketing agency website crafted in Webflow with fluid scroll animations, CMS-driven case studies, and pixel-perfect responsive breakpoints across desktop, tablet, and smartphone screens.',
-    image:
-      'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1000&q=80',
+    image: project1,
     liveUrl: '#',
   },
   {
@@ -46,8 +44,7 @@ const PROJECTS_DATA = [
     category: 'React Projects',
     description:
       'An interactive analytics and workflow management dashboard developed with React.js and GSAP micro-interactions. Built with reusable UI widgets, real-time data visualizations, and dark-mode architecture for seamless user experience.',
-    image:
-      'https://images.unsplash.com/photo-1555421689-491a97ff2040?auto=format&fit=crop&w=1000&q=80',
+    image: project1,
     liveUrl: '#',
   },
   {
@@ -56,8 +53,7 @@ const PROJECTS_DATA = [
     category: 'Frontend Projects',
     description:
       'A sleek, conversion-focused landing page built with semantic HTML5, SCSS, and vanilla JavaScript. Engineered for cross-browser compatibility, crisp typography, and smooth scroll-triggered animations.',
-    image:
-      'https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1000&q=80',
+    image: project1,
     liveUrl: '#',
   },
   {
@@ -66,8 +62,7 @@ const PROJECTS_DATA = [
     category: 'Webflow Projects',
     description:
       'Interactive property listing and architectural showcase built with Webflow CMS and custom interactions. Features dynamic property filtering, smooth gallery sliders, and ultra-responsive layout adaptation.',
-    image:
-      'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80',
+    image: project1,
     liveUrl: '#',
   },
 ];
@@ -76,21 +71,21 @@ const TABS = ['All', 'Frontend Projects', 'Webflow Projects', 'React Projects'];
 
 // Wide & Balanced Project Card
 const ProjectCard = ({ project }) => (
-  <div className="w-full h-full bg-[#2a2d2e] rounded-2xl overflow-hidden shadow-[0_22px_50px_rgba(0,0,0,0.55)] border border-white/10 flex flex-col justify-between transition-transform duration-300">
+  <div className="w-full h-full bg-[#171a1d] rounded-2xl overflow-hidden shadow-[0_22px_50px_rgba(0,0,0,0.55)] border border-white/10 flex flex-col justify-between transition-transform duration-300">
     {/* Top Device Mockup / Project Image */}
-    <div className="w-full h-44 min-[390px]:h-48 md:h-60 lg:h-64 bg-[#222526] overflow-hidden relative group shrink-0">
+    <div className="w-full p-2 md:p-4 h-auto md:h-60 lg:h-64 bg-transparent overflow-hidden relative group shrink-0">
       <img
         src={project.image}
         alt={project.title}
-        className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+        className="w-full h-auto object-cover object-center transition-transform duration-500 group-hover:scale-105"
       />
       <span className="absolute top-3.5 right-3.5 bg-[#171a1d]/85 backdrop-blur-sm text-gray-200 text-[11px] font-medium px-3 py-1 rounded-full border border-white/10">
         {project.category}
       </span>
     </div>
-
+{/* h-44 min-[390px]:h-48 md:h-60 lg:h-64  */}
     {/* Bottom Content: Underlined Bold Title + Short Description */}
-    <div className="p-5 md:p-7 flex-1 flex flex-col justify-start text-left bg-[#2a2d2e]">
+    <div className="p-[10px] md:p-5 flex-1 flex flex-col justify-start text-left bg-transparent">
       <a
         href={project.liveUrl}
         target="_blank"
